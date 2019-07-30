@@ -8,7 +8,8 @@
 #### Version 1.x specific
 - [jQuery UI](https://jqueryui.com/download/) version 1.12.1
 
-*Note: included in  source repository in **src/assets/jquery-ui/** directory. Removed from version 2.x*
+  *Note: included in  source repository in **src/assets/jquery-ui/** directory.  
+   Removed from version 2.x*
 
 
 #### Version 2.x specific
